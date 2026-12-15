@@ -5,7 +5,7 @@ Análise de dados de hospedagens de imóveis presentes no Air BNB
 # Sobre o projeto
 
 Esse é o projeto resultado no módulo 1 do curso de Data Analytics da Digital College em Fortaleza - CE.
-O objetivo do projeto consiste em minerar dados disponibilizados pelo Air BNB no Rio de Janeiro (https://insideairbnb.com/pt/get-the-data/) e responder as seguintes perguntas de negócio:
+O objetivo do projeto consiste em minerar dados disponibilizados pelo Air BNB no Rio de Janeiro até Setembro de 2026 (https://insideairbnb.com/pt/get-the-data/) e responder as seguintes perguntas de negócio:
 
 - Quais bairros têm poucos imóveis e alta demanda;
 - Quais bairros concentram imóveis de alto valor;
